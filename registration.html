@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>USER REGISTRATION - TERMINAL</title>
+</head>
+<body bgcolor="#000000" text="#00FF00" link="#00FF41" vlink="#00CC00" alink="#FF0040">
+<center>
+
+<h2><font face="Courier New, monospace" color="#00FF41" size="6">NEW USER INSERTION PROTOCOL</font></h2>
+<hr size="2" color="#004400" width="70%">
+
+<font face="Courier New, monospace" size="4">
+<a href="homepage.html">« BACK TO MAIN CONSOLE</a>
+</font>
+
+<br><br>
+
+<form action="confirm.html" method="post">
+<table border="2" bordercolor="#004d00" cellspacing="0" cellpadding="12" align="center" width="780">
+<tr bgcolor="#001a00">
+<td colspan="2" align="center">
+<font face="Courier New, monospace" color="#00FF41" size="5"><b>IDENTITY DATA COLLECTION</b></font>
+</td>
+</tr>
+
+<tr>
+<td align="right" valign="middle" width="240">
+<font face="Courier New, monospace" color="#00CC00" size="4">HANDLE / FULL NAME :</font>
+</td>
+<td valign="middle">
+<input type="text" name="fullname" size="45" maxlength="60" bgcolor="#000000" text="#00FF00" bordercolor="#33FF33">
+</td>
+</tr>
+
+<tr>
+<td align="right" valign="middle">
+<font face="Courier New, monospace" color="#00CC00" size="4">PHRASE (password) :</font>
+</td>
+<td valign="middle">
+<input type="password" name="pw" size="38" maxlength="20" bgcolor="#000000" text="#00FF00" bordercolor="#33FF33">
+</td>
+</tr>
+
+<tr>
+<td align="right" valign="middle">
+<font face="Courier New, monospace" color="#00CC00" size="4">GENDER NODE :</font>
+</td>
+<td valign="middle">
+<input type="radio" name="gender" value="male"> <font face="Courier New, monospace">Male</font>     
+<input type="radio" name="gender" value="female"> <font face="Courier New, monospace">Female</font>
+</td>
+</tr>
+
+<tr>
+<td align="right" valign="top">
+<font face="Courier New, monospace" color="#00CC00" size="4">INTERESTS :</font>
+</td>
+<td valign="top">
+<input type="checkbox" name="sports" value="cricket"> <font face="Courier New, monospace">Cricket</font><br>
+<input type="checkbox" name="sports" value="football"> <font face="Courier New, monospace">Football</font><br>
+<input type="checkbox" name="sports" value="coding"> <font face="Courier New, monospace">Coding / Hacking</font><br>
+<input type="checkbox" name="sports" value="other"> <font face="Courier New, monospace">Other</font>
+</td>
+</tr>
+
+<tr>
+<td align="right" valign="middle">
+<font face="Courier New, monospace" color="#00CC00" size="4">DIVISION / BRANCH :</font>
+</td>
+<td valign="middle">
+<select name="branch" size="1" bgcolor="#000000" text="#00FF00" bordercolor="#33FF33">
+<option value="">-- SELECT NODE --</option>
+<option value="ce">Computer Engineering</option>
+<option value="cse">Computer Science & Engineering</option>
+<option value="it">Information Technology</option>
+<option value="other">Other Division</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td align="right" valign="top">
+<font face="Courier New, monospace" color="#00CC00" size="4">MANIFESTO / ABOUT YOURSELF :</font>
+</td>
+<td valign="top">
+<textarea name="details" rows="6" cols="55" bgcolor="#000000" text="#00FF00" bordercolor="#33FF33"></textarea>
+</td>
+</tr>
+
+<tr>
+<td align="right" valign="middle">
+<font face="Courier New, monospace" color="#00CC00" size="4">UPLOAD AVATAR / PHOTO :</font>
+</td>
+<td valign="middle">
+<input type="file" name="photo" bgcolor="#000000" text="#00FF00" bordercolor="#33FF33">
+</td>
+</tr>
+
+<tr bgcolor="#001a00">
+<td colspan="2" align="center">
+<br>
+<input type="submit" value="EXECUTE INSERT" bgcolor="#000000" text="#00FF00" bordercolor="#33FF33" size="20">     
+<input type="reset" value="PURGE ALL" bgcolor="#000000" text="#00FF00" bordercolor="#33FF33" size="20">
+<br><br>
+</td>
+</tr>
+</table>
+</form>
+
+<br><br>
+
+<font face="Courier New, monospace" color="#004d00" size="3">
+[ WARNING: All entries are logged | Unauthorized use prohibited ]
+</font>
+
+</center>
+</body>
+</html>
